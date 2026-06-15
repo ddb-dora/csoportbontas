@@ -1,0 +1,27 @@
+﻿@page
+@model GroupApp.Pages.IndexModel
+
+<h1>Group Scheduler</h1>
+
+<form method="post">
+    <button asp-page-handler="Generate">Generate Groups</button>
+</form>
+
+@if (Model.Groups != null)
+{
+    int i = 1;
+
+    foreach (var group in Model.Groups)
+    {
+        <h3>Group @i</h3>
+
+        <ul>
+        @foreach (var m in group)
+        {
+            <li>@m.Name (@m.Age, @m.Sex)</li>
+        }
+        </ul>
+
+        i++;
+    }
+}

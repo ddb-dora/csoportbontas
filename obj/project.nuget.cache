@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "m2VsqDnLZV4=",
+  "success": true,
+  "projectFilePath": "D:\\Coding\\csoportbontas\\csoportbontas.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Dóra\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.8\\microsoft.aspnetcore.app.internal.assets.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

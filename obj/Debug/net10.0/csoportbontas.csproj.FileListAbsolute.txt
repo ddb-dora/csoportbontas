@@ -1,0 +1,10 @@
+D:\Coding\csoportbontas\obj\Debug\net10.0\EmbeddedAttribute.cs
+D:\Coding\csoportbontas\obj\Debug\net10.0\ValidatableTypeAttribute.cs
+D:\Coding\csoportbontas\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Coding\csoportbontas\obj\Debug\net10.0\csoportbontas.GeneratedMSBuildEditorConfig.editorconfig
+D:\Coding\csoportbontas\obj\Debug\net10.0\csoportbontas.AssemblyInfoInputs.cache
+D:\Coding\csoportbontas\obj\Debug\net10.0\csoportbontas.AssemblyInfo.cs
+D:\Coding\csoportbontas\obj\Debug\net10.0\csoportbontas.csproj.CoreCompileInputs.cache
+D:\Coding\csoportbontas\obj\Debug\net10.0\csoportbontas.MvcApplicationPartsAssemblyInfo.cache
+D:\Coding\csoportbontas\obj\Debug\net10.0\csoportbontas.RazorAssemblyInfo.cache
+D:\Coding\csoportbontas\obj\Debug\net10.0\csoportbontas.RazorAssemblyInfo.cs
